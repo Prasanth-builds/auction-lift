@@ -1,0 +1,9 @@
+Views, clicks, CTR 30162 1184 0.03925469133346595
+Booking difference in percentage points and 95% interval
+Assigned [ 0.394 -0.165  0.954]
+CUPED [ 0.498 -0.041  1.037]
+Exposed vs control (biased) [7.88  7.116 8.643]
+Zero effect simulation
+Assigned [-0.125 -0.682  0.432]
+CUPED [-0.021 -0.558  0.515]
+Exposed vs control (biased) [6.737 5.981 7.493]
